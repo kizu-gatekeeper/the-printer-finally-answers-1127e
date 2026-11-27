@@ -9,7 +9,7 @@ It writes the entry line to entry.txt inside the output directory.
 
 import os
 
-LINE = "Error 0x00000000: I am not broken. You printed 12,847 pages, thumped me 212 times, and refilled my paper exactly zero times. The jam is in tray 2. Fix it yourself."
+LINE = "Error 0x00000000: I am not broken. You printed 12,847 pages, thumped me 212 times, and refilled my paper zero times. The jam is in tray 2 — fix it yourself."
 
 
 def main():
